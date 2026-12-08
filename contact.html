@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order & Contact | Kesar Bakehouse</title>
+  <meta name="description" content="Order a cake, ask a question, or find Kesar Bakehouse on Paud Road, Kothrud, Pune.">
+  <link rel="icon" href="images/cupcake.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="Kesar Bakehouse home">
+        <span class="brand__name">Kesar</span><span class="brand__tag">Bakehouse</span>
+      </a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html#order" class="btn btn--primary">Order a Cake</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+        <h1>Order &amp; contact</h1>
+        <p>Place a cake order, ask a question, or just find your way to the shop. We reply within 2 hours during opening times.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <aside>
+          <div class="form-card" style="margin-bottom:22px">
+            <h2 style="font-size:1.6rem">Visit the shop</h2>
+            <ul class="info-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b>Address</b>Shop 4, Mayur Colony, Paud Road,<br>Kothrud, Pune 411038</div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><b>Phone / WhatsApp</b><a href="tel:+919876543210">+91 98765 43210</a></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><div><b>Email</b><a href="mailto:hello@kesarbakehouse.in">hello@kesarbakehouse.in</a></div></li>
+            </ul>
+          </div>
+          <div class="form-card" style="margin-bottom:22px">
+            <h2 style="font-size:1.6rem">Opening hours</h2>
+            <p class="open-status" id="open-status">Checking…</p>
+            <table class="hours" id="hours">
+              <tr data-day="1"><td>Monday</td><td>Closed</td></tr>
+              <tr data-day="2"><td>Tuesday</td><td>7:30 AM – 9:30 PM</td></tr>
+              <tr data-day="3"><td>Wednesday</td><td>7:30 AM – 9:30 PM</td></tr>
+              <tr data-day="4"><td>Thursday</td><td>7:30 AM – 9:30 PM</td></tr>
+              <tr data-day="5"><td>Friday</td><td>7:30 AM – 9:30 PM</td></tr>
+              <tr data-day="6"><td>Saturday</td><td>7:30 AM – 10:00 PM</td></tr>
+              <tr data-day="0"><td>Sunday</td><td>8:00 AM – 10:00 PM</td></tr>
+            </table>
+          </div>
+          <iframe class="map" title="Map showing Kothrud, Pune" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Paud%20Road%2C%20Kothrud%2C%20Pune&amp;z=15&amp;output=embed"></iframe>
+        </aside>
+
+        <div class="form-card" id="order">
+          <span class="eyebrow">Send us a message</span>
+          <h2 style="font-size:1.8rem">Place an order or ask a question</h2>
+          <form id="order-form" novalidate>
+            <div class="field">
+              <label>What can we help with? <span class="req">*</span></label>
+              <div class="radio-group">
+                <label><input type="radio" name="type" value="order" checked> Place an order</label>
+                <label><input type="radio" name="type" value="enquiry"> General enquiry</label>
+              </div>
+            </div>
+            <div class="form-row form-row--2">
+              <div class="field">
+                <label for="name">Your name <span class="req">*</span></label>
+                <input class="input" id="name" name="name" type="text" autocomplete="name" required>
+                <span class="error">Please enter your name.</span>
+              </div>
+              <div class="field">
+                <label for="phone">Mobile number <span class="req">*</span></label>
+                <input class="input" id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit number" required>
+                <span class="error">Enter a valid 10-digit Indian mobile number.</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="email">Email (optional)</label>
+              <input class="input" id="email" name="email" type="email" autocomplete="email">
+              <span class="error">That email doesn't look right.</span>
+            </div>
+
+            <div id="order-fields">
+              <div class="form-row form-row--2">
+                <div class="field">
+                  <label for="item">Item <span class="req">*</span></label>
+                  <select class="input" id="item" name="item">
+                    <option value="">Choose an item</option>
+                    <optgroup label="Cakes">
+                      <option>Custom Celebration Cake</option>
+                      <option>Kesar Pista Cake</option>
+                      <option>Rasmalai Cake</option>
+                      <option>Chocolate Truffle</option>
+                      <option>Black Forest</option>
+                      <option>Cupcake Box 6</option>
+                    </optgroup>
+                    <optgroup label="Breads">
+                      <option>Ladi Pav</option><option>Multigrain Loaf</option><option>Milk Bread</option><option>Garlic Loaf</option>
+                    </optgroup>
+                    <optgroup label="Cookies">
+                      <option>Pista Nankhatai</option><option>Jeera Biscuits</option><option>Atta Jaggery Cookies</option><option>Assorted Gift Jar</option>
+                    </optgroup>
+                    <optgroup label="Snacks">
+                      <option>Veg Puff</option><option>Paneer Puff</option><option>Toast Rusk</option><option>Butter Khari</option>
+                    </optgroup>
+                  </select>
+                  <span class="error">Please choose an item.</span>
+                </div>
+                <div class="field">
+                  <label for="qty">Quantity / weight <span class="req">*</span></label>
+                  <input class="input" id="qty" name="qty" type="text" placeholder="e.g. 1 kg or 2 boxes">
+                  <span class="error">Tell us how much you need.</span>
+                </div>
+              </div>
+              <div class="form-row form-row--2">
+                <div class="field">
+                  <label for="date">Pickup / delivery date <span class="req">*</span></label>
+                  <input class="input" id="date" name="date" type="date">
+                  <span class="error" id="date-error">Please choose a date from tomorrow onwards.</span>
+                </div>
+                <div class="field">
+                  <label for="mode">Pickup or delivery?</label>
+                  <select class="input" id="mode" name="mode">
+                    <option>Pickup from shop</option>
+                    <option>Home delivery (within 5 km)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message" id="message-label">Design ideas or message on cake</label>
+              <textarea class="input" id="message" name="message" maxlength="500" placeholder="e.g. 'Happy 10th Birthday Aarav', blue and gold theme"></textarea>
+              <span class="error">Please write your question.</span>
+              <p class="form-note"><span id="char-count">0</span>/500 characters</p>
+            </div>
+
+            <button type="submit" class="btn btn--primary" style="width:100%">Send Request</button>
+            <p class="form-note" style="margin-top:12px">We'll call or WhatsApp you to confirm the price before baking. No advance payment online.</p>
+            <div class="form-success" id="form-success" role="status" tabindex="-1"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Good to know</span>
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq">
+          <details><summary>Is everything really eggless?</summary><p>Yes. We have never used eggs in our kitchen, so there's no risk of cross-contamination.</p></details>
+          <details><summary>How early should I order a custom cake?</summary><p>At least 48 hours ahead for designer cakes, and 24 hours for simple message cakes. For weddings or 3+ kg cakes, please give us a week.</p></details>
+          <details><summary>Do you deliver?</summary><p>Free delivery within 5 km of the shop for orders above ₹500. Beyond that, we can arrange a courier at actual cost.</p></details>
+          <details><summary>Do you make Jain or sugar-free options?</summary><p>Many cakes can be made Jain (no root vegetables or gelatin). We offer jaggery-based cookies; fully sugar-free cakes on request.</p></details>
+          <details><summary>How do I pay?</summary><p>UPI, card or cash at pickup or delivery. For custom cakes we take a 50% advance by UPI after confirming the design.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Kesar Bakehouse</div>
+          <p>A family-run, 100% eggless bakery serving Kothrud since 2015.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Visit</h3>
+          <ul>
+            <li>Shop 4, Mayur Colony, Paud Road</li>
+            <li>Kothrud, Pune 411038</li>
+            <li>Tue–Sun · 7:30 AM – 9:30 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><a href="mailto:hello@kesarbakehouse.in">hello@kesarbakehouse.in</a></li>
+            <li><a href="https://wa.me/919876543210" target="_blank" rel="noopener">WhatsApp us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> Kesar Bakehouse. All rights reserved.</span>
+        <span>Concept website for a hypothetical business · Student web development project</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Gallery item">
+    <div class="lightbox__box">
+      <button class="lightbox__close" aria-label="Close">×</button>
+      <img src="" alt="">
+      <h3></h3>
+      <p></p>
+    </div>
+  </div>
+
+  <a class="fab" href="https://wa.me/919876543210?text=Hi%20Kesar%20Bakehouse%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>
+  </a>
+  <button class="to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
